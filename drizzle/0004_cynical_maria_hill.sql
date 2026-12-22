@@ -1,0 +1,2 @@
+ALTER TABLE "meter_readings" ADD COLUMN "client_request_id" text;--> statement-breakpoint
+CREATE UNIQUE INDEX "meter_readings_tenant_client_request_idx" ON "meter_readings" USING btree ("tenant_id","client_request_id");

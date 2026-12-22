@@ -1,0 +1,50 @@
+{
+  "name": "garten-crm",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "tsx --env-file=.env src/db/seed.ts",
+    "phase5:verify": "node scripts/phase5-verify.mjs",
+    "admin:create": "tsx --env-file=.env scripts/create-admin.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.900.0",
+    "clsx": "^2.1.1",
+    "drizzle-orm": "^0.44.0",
+    "fflate": "^0.8.4",
+    "ioredis": "^5.4.2",
+    "lucide-react": "^0.511.0",
+    "marked": "^15.0.12",
+    "next": "16.5.3",
+    "nodemailer": "^10.6.10",
+    "pdf-lib": "^1.17.1",
+    "pg": "^8.13.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwind-merge": "^3.3.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/pg": "^8.11.11",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "drizzle-kit": "^0.31.0",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.19.3",
+    "typescript": "^5"
+  }
+}
